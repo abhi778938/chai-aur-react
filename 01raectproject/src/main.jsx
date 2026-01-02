@@ -1,8 +1,10 @@
 
 import App from './App.jsx'
+import ReactDom from 'react-dom/client'
+import React from 'react'
 
-createRoot(document.getElementById('root')).render(
-  <StrictMode>
+ReactDom.createRoot(document.getElementById('root')).render(
+  
     <App />
-  </StrictMode>,
+
 )
